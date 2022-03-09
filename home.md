@@ -13,7 +13,7 @@ Descriptions and lists of descriptive documents...
 		- Use-Case diagram
 			- Use-Case 1 (text)
 			- Use-Case _n_ (text)
-		- Domain model
+		- [Domain Model (pdf)](https://gitlab.stud.idi.ntnu.no/felixalb/dcst1008-2022-group1/-/blob/main/documentation/renders/domainModel.pdf)
 		- Sequence diagrams
 		- Wireframes
 		- Usability Tests
