@@ -7,7 +7,8 @@ A complete description of our assignment, customer, planning, and methodology is
 #### Design Principles
 #### The Application
 
-## Requirements
+## Wiki Contents
+### Requirements
 - [Use-Case diagram](https://gitlab.stud.idi.ntnu.no/felixalb/dcst1008-2022-group1/-/blob/documentation/documentation/useCaseDiagram.puml)
     - Use-Case 1 (text)
     - Use-Case _n_ (text)
@@ -23,7 +24,7 @@ A complete description of our assignment, customer, planning, and methodology is
 - [Wireframes](https://gitlab.stud.idi.ntnu.no/felixalb/dcst1008-2022-group1/-/blob/main/documentation/ProjectUI.bmpr)
 - Usability Tests
 - Universal Design
-## System
+### System
 - Project structure
 - [Class diagram](https://gitlab.stud.idi.ntnu.no/felixalb/dcst1008-2022-group1/-/blob/main/documentation/classDiagram.puml)
 - Persistence
