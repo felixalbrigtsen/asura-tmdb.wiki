@@ -1,0 +1,1 @@
+## Measures to comply with Universal Designs will be added once product is closer to a finished state
