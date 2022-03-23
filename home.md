@@ -4,10 +4,11 @@
 A complete description of our assignment, customer, planning, and methodology is described in the [Vision document (PDF).](https://gitlab.stud.idi.ntnu.no/felixalb/dcst1008-2022-group1/-/blob/main/documentation/documents/visionDocument.pdf)
 
 #### The Customer
-#### Design Principles
 #### The Application
 
 ## Wiki Contents
+### Home Page
+Describing the customer and the application
 ### Requirements
 - [Use-Case diagram](https://gitlab.stud.idi.ntnu.no/felixalb/dcst1008-2022-group1/-/blob/documentation/documentation/useCaseDiagram.puml)
     - Use-Case 1 (text)
