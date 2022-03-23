@@ -11,8 +11,7 @@ A complete description of our assignment, customer, planning, and methodology is
 Describing the customer and the application
 ### Requirements
 - [Use-Case diagram](https://gitlab.stud.idi.ntnu.no/felixalb/dcst1008-2022-group1/-/blob/documentation/documentation/useCaseDiagram.puml)
-    - Use-Case 1 (text)
-    - Use-Case _n_ (text)
+- Use-Cases
 - [Domain Model (pdf)](https://gitlab.stud.idi.ntnu.no/felixalb/dcst1008-2022-group1/-/blob/main/documentation/renders/domainModel.pdf)
 - [Sequence diagrams](https://gitlab.stud.idi.ntnu.no/felixalb/dcst1008-2022-group1/-/tree/documentation/documentation/sequence_diagrams)
       (we decided to create five different sequence diagrams)
