@@ -2,7 +2,7 @@
 - [Vision document](Vision Document)
 - Requirements
   - [Use-Case Diagram](Use-Case Diagram)
-  - [Use-Case](Use-Case)
+  - [Use-Cases](Use-Cases)
   - [Domain Model](Domain Model)
   - [Sequence Diagrams](Sequence Diagrams)
   - [Wireframe](Wireframe)
