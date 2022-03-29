@@ -1,33 +1,28 @@
 # Asura System Tournament
+## DCST1008 Systemutvikling - Group 1
+_Members: Felix Albrigtsen, Kristoffer Longva Eriksen, Jonas Jødestøl Haugland, Kristoffer Juelsen_
 
 ## Introduction
 A complete description of our assignment, customer, planning, and methodology is described in the [Vision document (PDF).](https://gitlab.stud.idi.ntnu.no/felixalb/dcst1008-2022-group1/-/blob/main/documentation/documents/visionDocument.pdf)
 
-#### The Customer
-#### The Application
+
 
 ## Wiki Contents
-### Home Page
-Describing the customer and the application
+### Documentation
+[Vision document](https://gitlab.stud.idi.ntnu.no/felixalb/dcst1008-2022-group1/-/wikis/vision-document)
 ### Requirements
-- [Use-Case diagram](https://gitlab.stud.idi.ntnu.no/felixalb/dcst1008-2022-group1/-/blob/documentation/documentation/useCaseDiagram.puml)
-- Use-Cases
-- [Domain Model (pdf)](https://gitlab.stud.idi.ntnu.no/felixalb/dcst1008-2022-group1/-/blob/main/documentation/renders/domainModel.pdf)
-- [Sequence diagrams](https://gitlab.stud.idi.ntnu.no/felixalb/dcst1008-2022-group1/-/tree/documentation/documentation/sequence_diagrams)
-      (we decided to create five different sequence diagrams)
-    - [Create](https://gitlab.stud.idi.ntnu.no/felixalb/dcst1008-2022-group1/-/blob/documentation/documentation/sequence_diagrams/sequenceDiagramCreate.puml)
-    - [Login](https://gitlab.stud.idi.ntnu.no/felixalb/dcst1008-2022-group1/-/blob/documentation/documentation/sequence_diagrams/sequenceDiagramLogin.puml)
-    - [Manage](https://gitlab.stud.idi.ntnu.no/felixalb/dcst1008-2022-group1/-/blob/documentation/documentation/sequence_diagrams/sequenceDiagramManage.puml)
-    - [Manager](https://gitlab.stud.idi.ntnu.no/felixalb/dcst1008-2022-group1/-/blob/documentation/documentation/sequence_diagrams/sequenceDiagramManager.puml)
-    - [User](https://gitlab.stud.idi.ntnu.no/felixalb/dcst1008-2022-group1/-/blob/documentation/documentation/sequence_diagrams/sequenceDiagramUser.puml)
-- [Wireframes](https://gitlab.stud.idi.ntnu.no/felixalb/dcst1008-2022-group1/-/blob/main/documentation/ProjectUI.bmpr)
-- Usability Tests
-- Universal Design
+- [Use-Case diagram](https://gitlab.stud.idi.ntnu.no/felixalb/dcst1008-2022-group1/-/wikis/use-case-diagram)
+- [Use-Cases](https://gitlab.stud.idi.ntnu.no/felixalb/dcst1008-2022-group1/-/wikis/use-cases)
+- [Domain Model](https://gitlab.stud.idi.ntnu.no/felixalb/dcst1008-2022-group1/-/wikis/domain-model)
+- [Sequence diagrams](https://gitlab.stud.idi.ntnu.no/felixalb/dcst1008-2022-group1/-/wikis/sequence-diagrams)
+- [Wireframe](https://gitlab.stud.idi.ntnu.no/felixalb/dcst1008-2022-group1/-/wikis/wireframe)
+- [Usability Tests](https://gitlab.stud.idi.ntnu.no/felixalb/dcst1008-2022-group1/-/wikis/usability-tests)
+- [Universal Design](https://gitlab.stud.idi.ntnu.no/felixalb/dcst1008-2022-group1/-/wikis/universal-design)
 ### System
-- Project structure
-- [Class diagram](https://gitlab.stud.idi.ntnu.no/felixalb/dcst1008-2022-group1/-/blob/main/documentation/classDiagram.puml)
-- Persistence
-- Source code
-- Installation manual
-- User manual
-- Testing
+- [Project structure](https://gitlab.stud.idi.ntnu.no/felixalb/dcst1008-2022-group1/-/wikis/project-structure)
+- [Class diagram](https://gitlab.stud.idi.ntnu.no/felixalb/dcst1008-2022-group1/-/wikis/class-diagram)
+- [Persistence](https://gitlab.stud.idi.ntnu.no/felixalb/dcst1008-2022-group1/-/wikis/persistence)
+- [Source code](https://gitlab.stud.idi.ntnu.no/felixalb/dcst1008-2022-group1/-/wikis/source-code)
+- [Installation manual](https://gitlab.stud.idi.ntnu.no/felixalb/dcst1008-2022-group1/-/wikis/installation-manual)
+- [User manual](https://gitlab.stud.idi.ntnu.no/felixalb/dcst1008-2022-group1/-/wikis/user-manual)
+- [Testing](https://gitlab.stud.idi.ntnu.no/felixalb/dcst1008-2022-group1/-/wikis/testing)
