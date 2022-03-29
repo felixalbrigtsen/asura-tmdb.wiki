@@ -1,5 +1,3 @@
-# Renders of Sequence Diagrams
-
 ## User Sequence Diagram
 ![sequenceDiagramUser](uploads/719db3ecdab48501c5d32f88746322f8/sequenceDiagramUser.png)
 
