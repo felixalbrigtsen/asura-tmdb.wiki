@@ -1,4 +1,3 @@
-```plantuml
 @startuml Tournament System
 title Tournament System - Group 1 
 
@@ -80,4 +79,3 @@ TeamMng --> MembDel
 HomeView --> TouVtou
 HomeView --> TouVmatch
 @enduml
-```
