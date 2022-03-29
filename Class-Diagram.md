@@ -1,1 +1,1 @@
-## Render of Class Diagram will be added once finshed
+![classDiagram](uploads/a4dfed032b0f588d318afe8deb7a3d40/classDiagram.png)
