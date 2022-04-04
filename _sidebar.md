@@ -1,8 +1,8 @@
 - [Home](home)
 - [Vision document](vision-document)
 - Requirements
-  - [Use-Case Diagram](use-case-diagram)
-  - [Use-Cases](use-cases)
+  - [Use Case Diagram](use-case-diagram)
+  - [Use Cases](use-cases)
   - [Domain Model](domain-model)
   - [Sequence Diagrams](sequence-diagrams)
   - [Wireframe](wireframe)
