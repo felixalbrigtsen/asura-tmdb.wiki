@@ -25,4 +25,3 @@ A complete description of our assignment, customer, planning, and methodology is
 - [Source code](https://gitlab.stud.idi.ntnu.no/felixalb/dcst1008-2022-group1/-/wikis/source-code)
 - [Installation manual](https://gitlab.stud.idi.ntnu.no/felixalb/dcst1008-2022-group1/-/wikis/installation-manual)
 - [User manual](https://gitlab.stud.idi.ntnu.no/felixalb/dcst1008-2022-group1/-/wikis/user-manual)
-- [Testing](https://gitlab.stud.idi.ntnu.no/felixalb/dcst1008-2022-group1/-/wikis/testing)
