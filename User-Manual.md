@@ -46,7 +46,7 @@ There are three user access levels to the Asura Tournament System. These are use
 -	Below the menu icon there is a large create tournament button for creating tournaments.
 -	The rest of the page contains a list of current tournaments with an option to edit or view each of them.
 
-![tournament_overview](uploads/296cb08dcbaae5a672ce5897d20a43d9/tournament_overview.png)
+![tournament_overview](uploads/7627a365e2a4787560f7b2123ef0d0b8/tournament_overview.png)
 
 -	In addition to navigating to pages from the front page; once you have entered a specific tournament, it is also possible to navigate between pages in the navigation bar near the top of the page.
 -	In the navigation bar you also have options to copy an invite link to the asura discord, or a link to share the tournament.
