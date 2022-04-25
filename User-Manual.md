@@ -36,7 +36,7 @@ There are three user access levels to the Asura Tournament System. These are use
 
 -	Click the Login button in the top right of the front page.
 
-![login_page](uploads/92e6a6d0ce4ae0578a50664e2549951d/login_page.png)
+![login_page](uploads/6794f98e87bbb752646792665f0ba80b/login_page.png)
 
 -	Click the Sign in with Google button, and follow the instructions to log in.
 
