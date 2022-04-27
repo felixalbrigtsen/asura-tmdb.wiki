@@ -89,7 +89,7 @@ There are three user access levels to the Asura Tournament System. These are use
 
 ##### How to manage teams
 
-![manage_teams](uploads/d6616d0959fad2a664026dba73392dd3/manage_teams.png)
+![manage_teams](uploads/563157010823f673f9b8ade0d5cdaa8e/manage_teams.png)
 
 -	On the manage teams page, you can create teams by filling in the Team Name field and clicking the Create Team button, if the maximum number of teams has not already been reached.
 -	To delete a team, click the Delete button next to the team you want to delete.
