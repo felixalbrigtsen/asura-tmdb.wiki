@@ -1,10 +1,9 @@
-# Asura System Tournament
+# Asura Tournament System
 ## DCST1008 Systemutvikling - Group 1
 _Members: Felix Albrigtsen, Kristoffer Longva Eriksen, Jonas Jødestøl Haugland, Kristoffer Juelsen_
 
 ## Introduction
-A complete description of our assignment, customer, planning, and methodology is described in the [Vision document (PDF).](https://gitlab.stud.idi.ntnu.no/felixalb/dcst1008-2022-group1/-/blob/main/documentation/documents/visionDocument.pdf)
-
+A complete description of our assignment, customer, planning, and methodology is described in the [Vision document (PDF)](https://gitlab.stud.idi.ntnu.no/felixalb/dcst1008-2022-group1/-/blob/main/documentation/documents/visionDocument.pdf).
 
 
 ## Wiki Contents
