@@ -1,18 +1,6 @@
 This is guide describes the process of installing Asura Tournament Manager on your own server. At the time of writing, you can reach our production server at [https://asura.feal.no/](https://asura.feal.no/).
 
-- [Installation Manual](#installation-manual)
-  - [Before installing](#before-installing)
-  - [Download the source](#download-the-source)
-  - [Configure the client](#configure-the-client)
-    - [Install dependencies](#install-dependencies)
-    - [Configure environment variables](#configure-environment-variables)
-    - [Build the client](#build-the-client)
-  - [Configure the server](#configure-the-server)
-    - [Install dependencies](#install-dependencies-1)
-    - [Configure environment variables](#configure-environment-variables-1)
-    - [Initialize the database](#initialize-the-database)
-    - [Check the list of requirements](#check-the-list-of-requirements)
-  - [Start the server](#start-the-server)
+[[_TOC_]]
 
 ## Before installing
 Before installing Asura Tournament Manager, you need the following:
