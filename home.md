@@ -7,8 +7,10 @@ A complete description of our assignment, customer, planning, and methodology is
 
 
 ## Wiki Contents
+
 ### Documentation
-[Vision document](https://gitlab.stud.idi.ntnu.no/felixalb/dcst1008-2022-group1/-/wikis/vision-document)
+- [Vision document](https://gitlab.stud.idi.ntnu.no/felixalb/dcst1008-2022-group1/-/wikis/vision-document)
+
 ### Requirements
 - [Use-Case diagram](https://gitlab.stud.idi.ntnu.no/felixalb/dcst1008-2022-group1/-/wikis/use-case-diagram)
 - [Use-Cases](https://gitlab.stud.idi.ntnu.no/felixalb/dcst1008-2022-group1/-/wikis/use-cases)
@@ -17,6 +19,7 @@ A complete description of our assignment, customer, planning, and methodology is
 - [Wireframe](https://gitlab.stud.idi.ntnu.no/felixalb/dcst1008-2022-group1/-/wikis/wireframe)
 - [Usability Tests](https://gitlab.stud.idi.ntnu.no/felixalb/dcst1008-2022-group1/-/wikis/usability-tests)
 - [Universal Design](https://gitlab.stud.idi.ntnu.no/felixalb/dcst1008-2022-group1/-/wikis/universal-design)
+
 ### System
 - [Project structure](https://gitlab.stud.idi.ntnu.no/felixalb/dcst1008-2022-group1/-/wikis/project-structure)
 - [Class diagram](https://gitlab.stud.idi.ntnu.no/felixalb/dcst1008-2022-group1/-/wikis/class-diagram)
