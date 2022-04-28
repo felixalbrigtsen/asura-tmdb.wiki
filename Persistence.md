@@ -56,3 +56,4 @@ CREATE TABLE users (
     email TEXT NOT NULL,
     isManager BOOLEAN NOT NULL
 );
+```
