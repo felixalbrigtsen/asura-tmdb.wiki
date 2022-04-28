@@ -1,3 +1,5 @@
+[Vision PDF](uploads/ab1f020d0479831837465011e08bbc06/visionDocument.pdf)
+
 **Group 1**
 
 # Asura Tournament System
@@ -9,9 +11,9 @@
 ## Revision History
 | **Date** | **Version** | **Description** | **Author** |
 |----------|-------------|-----------------|------------|
-| 06/03/22 | 0.1 | Preliminary Draft | Felix Albrigtsen,Jonas Jødestøl Haugland,Kristoffer Juelsen,Kristoffer Longva Eriksen |
-| 16/03/22 | 0.2 | Changes according to supervisor meeting | Jonas Jødestøl Haugland,Kristoffer Juelsen |
-| 18/03/2022 | 1.0 | Final Draft | Felix Albrigtsen,Jonas Jødestøl Haugland,Kristoffer Juelsen |
+| 06/03/22 | 0.1 | Preliminary Draft | Felix Albrigtsen, Jonas Jødestøl Haugland, Kristoffer Juelsen, Kristoffer Longva Eriksen |
+| 16/03/22 | 0.2 | Changes according to supervisor meeting | Jonas Jødestøl Haugland, Kristoffer Juelsen |
+| 18/03/2022 | 1.0 | Final Draft | Felix Albrigtsen, Jonas Jødestøl Haugland, Kristoffer Juelsen |
 
 ## Table of Contents
 
@@ -103,7 +105,7 @@
 
 - [11.3 Installation Guides, Configuration, and Readme File](#\_Toc97497405)
 
-Vision
+# Vision
 
 # 1 **Introduction**
 
@@ -483,6 +485,6 @@ The user manual includes a basic guide on how to use the system and will also in
 
 To aid in team collaboration, planning, maintenance and documentation for the subject assignment, all code, models, and internal structures must be documented and presented on our wiki page hosted on GitLab. Source code should be written as clearly, readable, and concisely as possible, and be commented inline where appropriate. Documentation will be done in parallel with development, and not afterwards.
 
-## 11.3Installation Guides, Configuration, and Readme File
+## 11.3 Installation Guides, Configuration, and Readme File
 
 The product will be hosted by us, the developers, and maintained by us in a web-based environment, so there is no need for any installation guides for this specific project. Should be need arise for others to host this environment themselves installation guides can be procured.
