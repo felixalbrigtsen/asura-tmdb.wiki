@@ -10,9 +10,8 @@ The wiki page is intended to be read [online on NTNU-IDI GitLab](https://gitlab.
 ## Wiki Contents
 
 ### Documentation
-- [Vision document](https://gitlab.stud.idi.ntnu.no/felixalb/dcst1008-2022-group1/-/wikis/vision-document)
 
-### Requirements
+- [Vision document](https://gitlab.stud.idi.ntnu.no/felixalb/dcst1008-2022-group1/-/wikis/vision-document)
 - [Use-Case diagram](https://gitlab.stud.idi.ntnu.no/felixalb/dcst1008-2022-group1/-/wikis/use-case-diagram)
 - [Use-Cases](https://gitlab.stud.idi.ntnu.no/felixalb/dcst1008-2022-group1/-/wikis/use-cases)
 - [Domain Model](https://gitlab.stud.idi.ntnu.no/felixalb/dcst1008-2022-group1/-/wikis/domain-model)
