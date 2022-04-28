@@ -17,69 +17,69 @@
 
 [1 Introduction](#\_Toc97497362)
 
-[1.1 Purpose and scope](#\_Toc97497363)
+- [1.1 Purpose and scope](#\_Toc97497363)
 
-[1.2 Definitions, Acronyms, and Abbreviations](#\_Toc97497364)
+- [1.2 Definitions, Acronyms, and Abbreviations](#\_Toc97497364)
 
-[1.3 References](#\_Toc97497365)
+- [1.3 References](#\_Toc97497365)
 
-[1.4 Overview](#\_Toc97497366)
+- [1.4 Overview](#\_Toc97497366)
 
 [2 Positioning](#\_Toc97497367)
 
-[2.1 Business Opportunity](#\_Toc97497368)
+- [2.1 Business Opportunity](#\_Toc97497368)
 
-[2.2 Problem Statement](#\_Toc97497369)
+- [2.2 Problem Statement](#\_Toc97497369)
 
-[2.3 Product Position Statement](#\_Toc97497370)
+- [2.3 Product Position Statement](#\_Toc97497370)
 
 [3 Project goals](#\_Toc97497371)
 
-[3.1 Impact goals](#\_Toc97497372)
+- [3.1 Impact goals](#\_Toc97497372)
 
-[3.2 Result goals](#\_Toc97497373)
+- [3.2 Result goals](#\_Toc97497373)
 
-[3.3 Process goals](#\_Toc97497374)
+- [3.3 Process goals](#\_Toc97497374)
 
 [4 Stakeholder and User Descriptions.](#\_Toc97497375)
 
-[4.1 Market Demographics](#\_Toc97497376)
+- [4.1 Market Demographics](#\_Toc97497376)
 
-[4.2 Stakeholder Summary](#\_Toc97497377)
+- [4.2 Stakeholder Summary](#\_Toc97497377)
 
-[4.3 User Summary](#\_Toc97497378)
+- [4.3 User Summary](#\_Toc97497378)
 
-[4.4 User Environment](#\_Toc97497379)
+- [4.4 User Environment](#\_Toc97497379)
 
-[4.5 Key Stakeholder or User Needs](#\_Toc97497380)
+- [4.5 Key Stakeholder or User Needs](#\_Toc97497380)
 
-[4.6 Alternatives and Competition](#\_Toc97497381)
+- [4.6 Alternatives and Competition](#\_Toc97497381)
 
-[4.6.1 Challonge](#\_Toc97497382)
+  - [4.6.1 Challonge](#\_Toc97497382)
 
 [5 Product Overview](#\_Toc97497383)
 
-[5.1 Product Perspective](#\_Toc97497384)
+- [5.1 Product Perspective](#\_Toc97497384)
 
-[5.2 Summary of Capabilities](#\_Toc97497385)
+- [5.2 Summary of Capabilities](#\_Toc97497385)
 
-[5.3 Assumptions and Dependencies](#\_Toc97497386)
+- [5.3 Assumptions and Dependencies](#\_Toc97497386)
 
-[5.4 Risk analysis](#\_Toc97497387)
+- [5.4 Risk analysis](#\_Toc97497387)
 
-[5.5 Installation](#\_Toc97497388)
+- [5.5 Installation](#\_Toc97497388)
 
 [6 Product Features](#\_Toc97497389)
 
-[6.1 Intuitive web interface](#\_Toc97497390)
+- [6.1 Intuitive web interface](#\_Toc97497390)
 
-[6.2 User management](#\_Toc97497391)
+- [6.2 User management](#\_Toc97497391)
 
-[6.3 Easy Collaboration](#\_Toc97497392)
+- [6.3 Easy Collaboration](#\_Toc97497392)
 
-[6.4 Automatic Bracketing](#\_Toc97497393)
+- [6.4 Automatic Bracketing](#\_Toc97497393)
 
-[6.5 Scheduling](#\_Toc97497394)
+- [6.5 Scheduling](#\_Toc97497394)
 
 [7 Constraints](#\_Toc97497395)
 
@@ -89,19 +89,19 @@
 
 [10 Other Product Requirements](#\_Toc97497398)
 
-[10.1 Applicable Standards](#\_Toc97497399)
+- [10.1 Applicable Standards](#\_Toc97497399)
 
-[10.2 System Requirements](#\_Toc97497400)
+- [10.2 System Requirements](#\_Toc97497400)
 
-[10.3Performance Requirements](#\_Toc97497401)
+- [10.3 Performance Requirements](#\_Toc97497401)
 
 [11 Documentation Requirements](#\_Toc97497402)
 
-[11.1 User Manual](#\_Toc97497403)
+- [11.1 User Manual](#\_Toc97497403)
 
-[11.2 Internal Documentation](#\_Toc97497404)
+- [11.2 Internal Documentation](#\_Toc97497404)
 
-[11.3 Installation Guides, Configuration, and Readme File](#\_Toc97497405)
+- [11.3 Installation Guides, Configuration, and Readme File](#\_Toc97497405)
 
 Vision
 
