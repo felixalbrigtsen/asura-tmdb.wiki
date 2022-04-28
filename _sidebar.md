@@ -1,7 +1,8 @@
 #### [Home](home)
-- [Vision document](vision-document)
 
-##### Requirements
+##### Documentation
+
+  - [Vision document](vision-document)
   - [Use Case Diagram](use-case-diagram)
   - [Use Cases](use-cases)
   - [Domain Model](domain-model)
