@@ -1,6 +1,7 @@
-- [Home](home)
+#### [Home](home)
 - [Vision document](vision-document)
-- Requirements
+
+##### Requirements
   - [Use Case Diagram](use-case-diagram)
   - [Use Cases](use-cases)
   - [Domain Model](domain-model)
@@ -8,7 +9,8 @@
   - [Wireframe](wireframe)
   - [Usability Tests](usability-tests)
   - [Universal Design](universal-design)
-- System
+
+##### System
   - [Project Structure](project-structure)
   - [Class Diagram](class-diagram)
   - [Persistence](persistence)
