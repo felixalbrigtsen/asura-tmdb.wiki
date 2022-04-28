@@ -25,3 +25,13 @@
 ![Vision_Document_Group1-13](uploads/a9dd4ffbdc687517f26610ebcd0834cf/Vision_Document_Group1-13.png)
 
 ![Vision_Document_Group1-14](uploads/a5d782136972a779d7e6b64e468491eb/Vision_Document_Group1-14.png)
+
+| Need                                      | Priority | Concerns                     | Current Solution | Proposed Solutions                         |
+|-------------------------------------------|----------|------------------------------|------------------|--------------------------------------------|
+| Create a Tournament                       | High     |                              | None             | Web application UI                         |
+| Manage Tournaments                        | High     | Cooperation, multiple admins | None             | Web application UI                         |
+| View Tournaments & standings              | High     |                              | None             | Web application UI                         |
+| Complete tournament and announce a winner | Medium   |                              | None             | Web application and Discord                |
+| Archive tournaments                       | Low      |                              | None             | Export summary                             |
+| User notifications                        | Medium   | Integration with discord     | None             | Discord or Email                           |
+| Login system for organizers               | High     | Security, privacy            |                  | Web interface with cookies/browser storage |
