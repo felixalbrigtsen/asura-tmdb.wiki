@@ -9,22 +9,22 @@ The wiki page is intended to be read [online on NTNU-IDI GitLab](https://gitlab.
 
 ## Wiki Contents
 
-- [Vision document](https://gitlab.stud.idi.ntnu.no/felixalb/dcst1008-2022-group1/-/wikis/vision-document)
+- [Vision document](vision-document)
 
 ### Documentation
 
-- [Use-Case diagram](https://gitlab.stud.idi.ntnu.no/felixalb/dcst1008-2022-group1/-/wikis/use-case-diagram)
-- [Use-Cases](https://gitlab.stud.idi.ntnu.no/felixalb/dcst1008-2022-group1/-/wikis/use-cases)
-- [Domain Model](https://gitlab.stud.idi.ntnu.no/felixalb/dcst1008-2022-group1/-/wikis/domain-model)
-- [Sequence diagrams](https://gitlab.stud.idi.ntnu.no/felixalb/dcst1008-2022-group1/-/wikis/sequence-diagrams)
-- [Wireframe](https://gitlab.stud.idi.ntnu.no/felixalb/dcst1008-2022-group1/-/wikis/wireframe)
-- [Usability Tests](https://gitlab.stud.idi.ntnu.no/felixalb/dcst1008-2022-group1/-/wikis/usability-tests)
-- [Universal Design](https://gitlab.stud.idi.ntnu.no/felixalb/dcst1008-2022-group1/-/wikis/universal-design)
+- [Use-Case diagram](use-case-diagram)
+- [Use-Cases](use-cases)
+- [Domain Model](domain-model)
+- [Sequence diagrams](sequence-diagrams)
+- [Wireframe](wireframe)
+- [Usability Tests](usability-tests)
+- [Universal Design](universal-design)
 
 ### System
-- [Project structure](https://gitlab.stud.idi.ntnu.no/felixalb/dcst1008-2022-group1/-/wikis/project-structure)
-- [Class diagram](https://gitlab.stud.idi.ntnu.no/felixalb/dcst1008-2022-group1/-/wikis/class-diagram)
-- [Persistence](https://gitlab.stud.idi.ntnu.no/felixalb/dcst1008-2022-group1/-/wikis/persistence)
-- [Source code](https://gitlab.stud.idi.ntnu.no/felixalb/dcst1008-2022-group1/-/wikis/source-code)
-- [Installation manual](https://gitlab.stud.idi.ntnu.no/felixalb/dcst1008-2022-group1/-/wikis/installation-manual)
-- [User manual](https://gitlab.stud.idi.ntnu.no/felixalb/dcst1008-2022-group1/-/wikis/user-manual)
+- [Project structure](project-structure)
+- [Class diagram](class-diagram)
+- [Persistence](persistence)
+- [Source code](source-code)
+- [Installation manual](installation-manual)
+- [User manual](user-manual)
