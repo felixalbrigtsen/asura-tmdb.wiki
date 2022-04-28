@@ -4,6 +4,7 @@ _Members: Felix Albrigtsen, Kristoffer Longva Eriksen, Jonas Jødestøl Haugland
 
 ## Introduction
 A complete description of our assignment, customer, planning, and methodology is described in the [Vision document (PDF)](https://gitlab.stud.idi.ntnu.no/felixalb/dcst1008-2022-group1/-/blob/main/documentation/documents/visionDocument.pdf).
+The wiki page is intended to be read [online on NTNU-IDI GitLab](https://gitlab.stud.idi.ntnu.no/felixalb/dcst1008-2022-group1/-/wikis/home) and *not* in PDF or any other non-interactive format.
 
 
 ## Wiki Contents
